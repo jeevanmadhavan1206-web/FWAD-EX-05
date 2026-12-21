@@ -30,7 +30,7 @@ Step 7:
 Publish the website in Localhost.
 
 PROGRAM:
-<!DOCTYPE html>
+```<!DOCTYPE html>
 <html>
 <head>
     <title>Spice Garden Restaurant</title>
@@ -72,7 +72,7 @@ PROGRAM:
 </body>
 </html>
 
-
+```
 OUTPUT:
 <img width="1522" height="771" alt="image" src="https://github.com/user-attachments/assets/c691daca-710a-4b9d-8b8b-43a8af9a4a3a" />
 <img width="1091" height="827" alt="image" src="https://github.com/user-attachments/assets/d6c92b82-ed08-4387-96b8-43af4f78cf6f" />
